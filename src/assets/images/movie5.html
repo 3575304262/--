@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+<svg width="500" height="750" xmlns="http://www.w3.org/2000/svg">
+  <!-- 力量感背景 -->
+  <rect width="500" height="750" fill="#222222"/>
+  <!-- 橙色渐变 -->
+  <rect width="500" height="750" fill="url(#orangeGradient)" opacity="0.3"/>
+  <!-- 标题 -->
+  <text x="250" y="200" font-family="Arial" font-size="48" font-weight="bold" fill="#FF6600" text-anchor="middle">八角笼中</text>
+  <!-- 副标题 -->
+  <text x="250" y="260" font-family="Arial" font-size="24" fill="#cccccc" text-anchor="middle">剧情 | 动作</text>
+  <!-- 装饰元素：八角笼 -->
+  <rect x="100" y="350" width="300" height="300" fill="none" stroke="#FF6600" stroke-width="4" stroke-dasharray="10,5"/>
+  <!-- 交叉线条模拟笼网 -->
+  <path d="M100,350 L400,650" stroke="#666666" stroke-width="2"/>
+  <path d="M400,350 L100,650" stroke="#666666" stroke-width="2"/>
+  <!-- 渐变定义 -->
+  <defs>
+    <linearGradient id="orangeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6600;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#331100;stop-opacity:0.2"/>
+    </linearGradient>
+  </defs>
+</svg>
+</body>
+</html>

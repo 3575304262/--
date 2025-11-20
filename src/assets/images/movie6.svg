@@ -1,0 +1,25 @@
+<svg width="500" height="750" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="500" height="750" fill="url(#paperGradient)"/>
+  <!-- 宣纸纹理效果 -->
+  <rect width="500" height="750" fill="url(#texturePattern)" opacity="0.1"/>
+  <!-- 标题 -->
+  <text x="250" y="200" font-family="Arial" font-size="48" font-weight="bold" fill="#8b0000" text-anchor="middle">长安三万里</text>
+  <!-- 副标题 -->
+  <text x="250" y="260" font-family="Arial" font-size="24" fill="#663300" text-anchor="middle">动画 | 历史</text>
+  <!-- 古风建筑轮廓 -->
+  <path d="M100,600 L120,500 L140,600 M160,600 L180,480 L200,600 M220,600 L240,520 L260,600 M280,600 L300,490 L320,600 M340,600 L360,510 L380,600 M400,600 L420,530 L440,600" stroke="#663300" stroke-width="3" fill="none"/>
+  <!-- 装饰云纹 -->
+  <path d="M150,350 Q170,320 200,330 Q230,340 240,370 Q250,400 220,390 Q190,380 170,390 Q150,400 130,380 Q110,360 130,340 Q150,320 170,330 Q190,340 180,360 Q170,380 150,370 Q130,360 130,340 Q140,330 150,340 Z" fill="none" stroke="#663300" stroke-width="2"/>
+  <path d="M350,350 Q370,320 400,330 Q430,340 440,370 Q450,400 420,390 Q390,380 370,390 Q350,400 330,380 Q310,360 330,340 Q350,320 370,330 Q390,340 380,360 Q370,380 350,370 Q330,360 330,340 Q340,330 350,340 Z" fill="none" stroke="#663300" stroke-width="2"/>
+  <!-- 渐变和图案定义 -->
+  <defs>
+    <linearGradient id="paperGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0e6d2" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#d9c8a9" stop-opacity="1"/>
+    </linearGradient>
+    <pattern id="texturePattern" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#000000" opacity="0.3"/>
+    </pattern>
+  </defs>
+</svg>

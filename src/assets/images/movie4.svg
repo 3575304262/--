@@ -1,0 +1,27 @@
+<svg width="500" height="750" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="500" height="750" fill="url(#blueGradient)"/>
+  <!-- 神秘背景效果 -->
+  <circle cx="250" cy="450" r="200" fill="rgba(0, 0, 100, 0.3)"/>
+  <circle cx="300" cy="400" r="150" fill="rgba(0, 0, 80, 0.4)"/>
+  <!-- 标题 -->
+  <text x="250" y="200" font-family="Arial" font-size="48" font-weight="bold" fill="#ffffff" text-anchor="middle">消失的她</text>
+  <!-- 副标题 -->
+  <text x="250" y="260" font-family="Arial" font-size="24" fill="#cccccc" text-anchor="middle">悬疑 | 犯罪</text>
+  <!-- 神秘轮廓装饰 -->
+  <path d="M150,350 C200,300 300,300 350,350 C400,400 400,500 350,550 C300,600 200,600 150,550 C100,500 100,400 150,350" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="5,5"/>
+  <path d="M180,380 C220,340 280,340 320,380 C360,420 360,480 320,520 C280,560 220,560 180,520 C140,480 140,420 180,380" fill="none" stroke="#ffffff" stroke-width="1"/>
+  <!-- 装饰点 -->
+  <circle cx="250" cy="450" r="3" fill="#ffffff"/>
+  <circle cx="220" cy="420" r="2" fill="#ffffff"/>
+  <circle cx="280" cy="420" r="2" fill="#ffffff"/>
+  <circle cx="220" cy="480" r="2" fill="#ffffff"/>
+  <circle cx="280" cy="480" r="2" fill="#ffffff"/>
+  <!-- 渐变定义 -->
+  <defs>
+    <linearGradient id="blueGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#000066" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#000033" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+</svg>

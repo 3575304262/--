@@ -1,0 +1,32 @@
+<svg width="500" height="750" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="500" height="750" fill="#000033"/>
+  <!-- 星星 -->
+  <circle cx="100" cy="100" r="2" fill="#ffffff"/>
+  <circle cx="150" cy="150" r="1" fill="#ffffff"/>
+  <circle cx="200" cy="120" r="1.5" fill="#ffffff"/>
+  <circle cx="250" cy="80" r="2" fill="#ffffff"/>
+  <circle cx="300" cy="140" r="1" fill="#ffffff"/>
+  <circle cx="350" cy="100" r="1.5" fill="#ffffff"/>
+  <circle cx="400" cy="150" r="2" fill="#ffffff"/>
+  <circle cx="450" cy="120" r="1" fill="#ffffff"/>
+  <!-- 标题 -->
+  <text x="250" y="200" font-family="Arial" font-size="48" font-weight="bold" fill="#ffffff" text-anchor="middle">独行月球</text>
+  <!-- 副标题 -->
+  <text x="250" y="260" font-family="Arial" font-size="24" fill="#cccccc" text-anchor="middle">喜剧 | 科幻</text>
+  <!-- 月球 -->
+  <circle cx="250" cy="450" r="150" fill="url(#moonGradient)"/>
+  <!-- 月球表面特征 -->
+  <circle cx="200" cy="400" r="10" fill="#666666"/>
+  <circle cx="280" cy="420" r="15" fill="#777777"/>
+  <circle cx="320" cy="480" r="12" fill="#888888"/>
+  <circle cx="220" cy="480" r="8" fill="#999999"/>
+  <path d="M200,450 Q250,500 300,450" fill="none" stroke="#666666" stroke-width="3"/>
+  <!-- 渐变定义 -->
+  <defs>
+    <radialGradient id="moonGradient" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#aaaaaa" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+</svg>

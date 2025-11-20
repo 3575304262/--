@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123",
+      "phone": "13800138000",
+      "avatar": "/default-avatar.png"
+    }
+  ]
+}

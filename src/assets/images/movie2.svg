@@ -1,0 +1,19 @@
+<svg width="500" height="750" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="500" height="750" fill="url(#redGradient)"/>
+  <!-- 标题 -->
+  <text x="250" y="200" font-family="Arial" font-size="48" font-weight="bold" fill="#ffffff" text-anchor="middle">满江红</text>
+  <!-- 副标题 -->
+  <text x="250" y="260" font-family="Arial" font-size="24" fill="#ffffcc" text-anchor="middle">历史 | 悬疑</text>
+  <!-- 装饰元素 -->
+  <path d="M100,300 Q250,250 400,300 Q250,350 100,300" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M100,350 Q250,300 400,350 Q250,400 100,350" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M100,400 Q250,350 400,400 Q250,450 100,400" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <!-- 渐变定义 -->
+  <defs>
+    <linearGradient id="redGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b0000" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#4a0000" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+</svg>

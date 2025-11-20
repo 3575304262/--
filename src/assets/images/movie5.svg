@@ -1,0 +1,23 @@
+<svg width="500" height="750" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="500" height="750" fill="url(#orangeGradient)"/>
+  <!-- 标题 -->
+  <text x="250" y="200" font-family="Arial" font-size="48" font-weight="bold" fill="#ffffff" text-anchor="middle">八角笼中</text>
+  <!-- 副标题 -->
+  <text x="250" y="260" font-family="Arial" font-size="24" fill="#ffffcc" text-anchor="middle">动作 | 剧情</text>
+  <!-- 八角笼 -->
+  <polygon points="150,350 350,350 400,500 350,650 150,650 100,500" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <polygon points="175,375 325,375 375,500 325,625 175,625 125,500" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <!-- 笼绳效果 -->
+  <path d="M250,350 L250,650" stroke="#ffffff" stroke-width="2" stroke-dasharray="10,5"/>
+  <path d="M150,500 L400,500" stroke="#ffffff" stroke-width="2" stroke-dasharray="10,5"/>
+  <path d="M200,425 L300,575" stroke="#ffffff" stroke-width="2" stroke-dasharray="10,5"/>
+  <path d="M300,425 L200,575" stroke="#ffffff" stroke-width="2" stroke-dasharray="10,5"/>
+  <!-- 渐变定义 -->
+  <defs>
+    <linearGradient id="orangeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cc6600" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#663300" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+</svg>

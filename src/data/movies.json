@@ -1,0 +1,82 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "流浪地球2",
+      "director": "郭帆",
+      "actors": ["吴京", "刘德华", "李雪健"],
+      "duration": 173,
+      "releaseDate": "2023-01-22",
+      "rating": 8.2,
+      "genre": ["科幻", "冒险"],
+      "poster": "/src/assets/images/movie1.svg",
+      "description": "太阳即将毁灭，人类在地球表面建造出巨大的推进器，寻找新家园。然而宇宙之路危机四伏，为了拯救地球，流浪地球时代的年轻人再次挺身而出，展开争分夺秒的生死之战。",
+      "price": 40
+    },
+    {
+      "id": "2",
+      "title": "满江红",
+      "director": "张艺谋",
+      "actors": ["沈腾", "易烊千玺", "张译"],
+      "duration": 159,
+      "releaseDate": "2023-01-22",
+      "rating": 7.1,
+      "genre": ["悬疑", "喜剧", "历史"],
+      "poster": "/src/assets/images/movie2.svg",
+      "description": "南宋绍兴年间，岳飞死后四年，秦桧率兵与金国会谈。会谈前夜，金国使者死在宰相驻地，所携密信也不翼而飞。一个小兵与亲兵营副统领机缘巧合被裹挟进这巨大阴谋之中。",
+      "price": 40
+    },
+    {
+      "id": "3",
+      "title": "独行月球",
+      "director": "张吃鱼",
+      "actors": ["沈腾", "马丽", "常远"],
+      "duration": 122,
+      "releaseDate": "2022-07-29",
+      "rating": 6.7,
+      "genre": ["喜剧", "科幻"],
+      "poster": "/src/assets/images/movie3.svg",
+      "description": "人类为抵御小行星的撞击，拯救地球，在月球部署了月盾计划。全员撤离时，维修工独孤月意外留在了月球。不料月盾计划失败，独孤月成为了\"宇宙最后的人类\"，开始了他在月球上破罐子破摔的生活。",
+      "price": 40
+    },
+    {
+      "id": "4",
+      "title": "消失的她",
+      "director": "崔睿",
+      "actors": ["朱一龙", "倪妮", "文咏珊"],
+      "duration": 121,
+      "releaseDate": "2023-06-22",
+      "rating": 6.5,
+      "genre": ["悬疑", "犯罪"],
+      "poster": "/src/assets/images/movie4.svg",
+      "description": "何非的妻子李木子在结婚周年旅行中离奇消失，在何非苦寻无果之时妻子再次现身，何非却坚持眼前的陌生女人并非妻子，妻子拿出了身份证明进行自证，夫妻二人似乎都有不可告人的秘密。",
+      "price": 40
+    },
+    {
+      "id": "5",
+      "title": "八角笼中",
+      "director": "王宝强",
+      "actors": ["王宝强", "陈永胜", "史彭元"],
+      "duration": 117,
+      "releaseDate": "2023-07-06",
+      "rating": 7.3,
+      "genre": ["剧情", "动作"],
+      "poster": "/src/assets/images/movie5.svg",
+      "description": "讲述了向腾辉带领一群孩子突出命运重围，探寻人生出路的故事。",
+      "price": 40
+    },
+    {
+      "id": "6",
+      "title": "长安三万里",
+      "director": "谢君伟",
+      "actors": ["杨天翔", "凌振赫", "吴俊全"],
+      "duration": 168,
+      "releaseDate": "2023-07-08",
+      "rating": 8.3,
+      "genre": ["动画", "历史", "武侠"],
+      "poster": "/src/assets/images/movie6.svg",
+      "description": "以盛唐为背景，讲述安史之乱后，整个长安因战争而陷入混乱，身处局势之中的高适回忆起自己与李白的过往。",
+      "price": 40
+    }
+  ]
+}
